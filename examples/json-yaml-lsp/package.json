@@ -13,7 +13,7 @@
     "vscode-json-languageservice": "^5.3.7",
     "vscode-languageserver": "^9.0.1",
     "vscode-languageserver-textdocument": "^1.0.11",
-    "yaml-language-server": "^1.21.0"
+    "yaml-language-server": "^1.23.0"
   },
   "devDependencies": {
     "ts-node": "^10.9.2",
